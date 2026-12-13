@@ -1,0 +1,388 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 8 0 R 10 0 R 12 0 R ] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+7 0 obj
+<< /Length 8050 >>
+stream
+q 0.043 0.071 0.125 rg 48.00 721.89 499.28 74.00 re f Q
+q 0.086 0.455 0.722 rg 48.00 721.89 5.50 74.00 re f Q
+BT /F2 8.50 Tf 0.220 0.740 0.970 rg 66.00 771.89 Td (CAPSTONE PROJECT #30  |  SHIPPING \(DEV\)) Tj ET
+BT /F2 20.00 Tf 1.000 1.000 1.000 rg 66.00 745.89 Td (Capstone Report: Project #30 - Uptime Alert Bot) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 0.945 0.965 0.985 rg 48.00 664.89 499.28 43.00 re B Q
+q 0.086 0.455 0.722 rg 48.00 664.89 3.50 43.00 re f Q
+BT /F4 9.80 Tf 0.118 0.161 0.231 rg 62.00 690.89 Td (One-line pitch: A simple Python tool that checks websites automatically and sends the owner one) Tj ET
+BT /F4 9.80 Tf 0.118 0.161 0.231 rg 62.00 677.39 Td (clear message when the site goes DOWN, and another when it comes back UP.) Tj ET
+BT /F1 9.50 Tf 0.118 0.161 0.231 rg 48.00 644.89 Td (By: Sidhanth Prabhu R \(BT2024027\)  |  GitHub: https://github.com/SidhanthPrabhu/Uptime-Alert-Bot) Tj ET
+BT /F2 13.50 Tf 0.043 0.071 0.125 rg 48.00 618.69 Td (Step 1: Define the Problem) Tj ET
+q 0.086 0.455 0.722 RG 1.20 w 48.00 612.69 m 547.28 612.69 l S Q
+BT /F2 10.00 Tf 0.043 0.071 0.125 rg 48.00 591.69 Td (The Problem) Tj ET
+BT /F1 9.50 Tf 0.118 0.161 0.231 rg 48.00 575.69 Td (Most small websites \(student projects, club event pages, and local shop sites\) do not have anyone watching) Tj ET
+BT /F1 9.50 Tf 0.118 0.161 0.231 rg 48.00 562.49 Td (them all day. When a server crashes or a link breaks, the owner usually finds out only after someone) Tj ET
+BT /F1 9.50 Tf 0.118 0.161 0.231 rg 48.00 549.29 Td (complains. By then, students miss registrations, judges see an error page, or customers leave.) Tj ET
+BT /F2 10.00 Tf 0.043 0.071 0.125 rg 48.00 528.09 Td (Why this matters) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 512.09 Td (-) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 512.09 Td (Setting up big company monitoring tools feels too complicated and often costs money.) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 496.59 Td (-) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 496.59 Td (Sending an alert on every single failed check creates too many false alarms, so people stop paying) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 483.59 Td (attention to them.) Tj ET
+BT /F2 10.00 Tf 0.043 0.071 0.125 rg 48.00 465.09 Td (Who is affected \(Stakeholders\)) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 449.09 Td (1.) Tj ET
+BT 64.00 449.09 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (Student Project / Club Leads:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( need to know quickly if a demo or event signup page stops working.) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 433.59 Td (2.) Tj ET
+BT 64.00 433.59 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (Local Shop Owners:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( depend on their website for menus, contact details, or orders without having an IT) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 420.59 Td (team.) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 405.09 Td (3.) Tj ET
+BT 64.00 405.09 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (Campus IT / Faculty:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( want a simple record of when student websites were up or down over time.) Tj ET
+BT /F2 13.50 Tf 0.043 0.071 0.125 rg 48.00 381.59 Td (Step 2: Talking to Stakeholders) Tj ET
+q 0.086 0.455 0.722 RG 1.20 w 48.00 375.59 m 547.28 375.59 l S Q
+BT /F1 9.50 Tf 0.118 0.161 0.231 rg 48.00 357.59 Td (We spoke with people from all three stakeholder groups to understand how website outages affect them and) Tj ET
+BT /F1 9.50 Tf 0.118 0.161 0.231 rg 48.00 344.39 Td (what kind of alerts they actually want.) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 0.090 0.160 0.290 rg 48.00 314.79 499.28 21.40 re B Q
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 54.00 323.19 Td (Stakeholder Type) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 147.86 336.19 m 147.86 314.79 l S Q
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 153.86 323.19 Td (Questions Asked) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 297.64 336.19 m 297.64 314.79 l S Q
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 303.64 323.19 Td (Notes / Key Takeaway) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 0.972 0.980 0.990 rg 48.00 247.79 499.28 67.00 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 301.79 Td (1. Student / Club) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 290.39 Td (Owner) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 147.86 314.79 m 147.86 247.79 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 153.86 301.79 Td (Have you ever found out a site) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 153.86 290.39 Td (was down from a friend instead of) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 153.86 278.99 Td (an alert? Where would you want) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 153.86 267.59 Td (alerts?) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 297.64 314.79 m 297.64 247.79 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 301.79 Td (Usually finds out when someone posts in the WhatsApp or) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 290.39 Td (Discord group saying "the registration link isn't) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 278.99 Td (opening." Nobody remembers to open a separate dashboard,) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 267.59 Td (so they just want a quick message in Discord with the link) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 256.19 Td (and error so they can fix it fast.) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 1.000 1.000 1.000 rg 48.00 192.19 499.28 55.60 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 234.79 Td (2. Local Shop Owner) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 147.86 247.79 m 147.86 192.19 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 153.86 234.79 Td (If your website stopped loading) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 153.86 223.39 Td (for 2 hours, how would you) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 153.86 211.99 Td (notice? What makes an alert) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 153.86 200.59 Td (actually useful?) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 297.64 247.79 m 297.64 192.19 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 234.79 Td (Probably wouldn't notice until a customer calls or walks) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 223.39 Td (in asking why the menu page isn't loading. Doesn't want) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 211.99 Td (tech terms or nonstop messages: just one plain message) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 200.59 Td (saying the site is down, and another once it's back up.) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 0.972 0.980 0.990 rg 48.00 113.79 499.28 78.40 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 179.19 Td (3. Campus IT /) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 167.79 Td (Faculty) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 147.86 192.19 m 147.86 113.79 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 153.86 179.19 Td (Would a CSV log of checks and) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 153.86 167.79 Td (uptime % help during demos or) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 153.86 156.39 Td (reviews? How many failed checks) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 153.86 144.99 Td (should trigger an alert?) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 297.64 192.19 m 297.64 113.79 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 179.19 Td (Likes having a simple file with dates and times) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 167.79 Td (\(history.csv and alerts.log\) to see if projects stayed) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 156.39 Td (online after demo day. Mentioned that campus Wi-Fi drops) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 144.99 Td (for a second all the time, so waiting for 3 failed checks) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 133.59 Td (in a row \(the common default in tools like Kubernetes and) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 303.64 122.19 Td (AWS Route 53\) makes sense.) Tj ET
+q 0.820 0.850 0.900 RG 0.50 w 48.00 36.00 m 547.28 36.00 l S Q
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 493.28 24.00 Td (Page 1 of 3) Tj ET
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 48.00 24.00 Td (Project #30: Uptime Alert Bot  |  Sidhanth Prabhu R (BT2024027)) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 8017 >>
+stream
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 48.00 811.89 Td (Uptime Alert Bot  |  Capstone Report \(#30\)) Tj ET
+q 0.820 0.850 0.900 RG 0.50 w 48.00 805.89 m 547.28 805.89 l S Q
+BT /F2 13.50 Tf 0.043 0.071 0.125 rg 48.00 773.89 Td (Step 3: Project Scope & Final Shape) Tj ET
+q 0.086 0.455 0.722 RG 1.20 w 48.00 767.89 m 547.28 767.89 l S Q
+BT /F1 9.50 Tf 0.118 0.161 0.231 rg 48.00 749.89 Td (Based on what users need, the Uptime Alert Bot focuses on four clear jobs:) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 731.69 Td (1.) Tj ET
+BT 64.00 731.69 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (Automatic Website Checks:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( opens each link in sites.json, checks if it loads \(HTTP 200\), and records how) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 718.69 Td (fast it responded \(latency_ms\).) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 703.19 Td (2.) Tj ET
+BT 64.00 703.19 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (No False Alarms:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( waits for 3 failed checks in a row \(failures_before_alert: 3, the standard default in) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 690.19 Td (tools like Kubernetes, AWS Route 53, and Nagios\) before sending an alert. A quick one-second network) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 677.19 Td (drop will not trigger a message.) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 661.69 Td (3.) Tj ET
+BT 64.00 661.69 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (No Spam Messages:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( sends one DOWN message when an outage is real, stays quiet while the site is still) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 648.69 Td (down, and sends one RECOVERED message when it works again.) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 633.19 Td (4.) Tj ET
+BT 64.00 633.19 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (Clear Alerts & Saved Logs:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( sends alerts to a webhook URL \(like Discord or a custom endpoint\) and saves) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 620.19 Td (every check in data/history.csv and every alert in data/alerts.log.) Tj ET
+BT /F2 13.50 Tf 0.043 0.071 0.125 rg 48.00 596.69 Td (Step 4: Solution & Execution Plan) Tj ET
+q 0.086 0.455 0.722 RG 1.20 w 48.00 590.69 m 547.28 590.69 l S Q
+BT /F2 10.50 Tf 0.086 0.455 0.722 rg 48.00 567.69 Td (How It Works) Tj ET
+q 0.820 0.850 0.900 RG 0.50 w 0.940 0.950 0.965 rg 48.00 498.89 499.28 60.80 re B Q
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 543.69 Td (sites.json  --->  monitor.py  --->  data/history.csv   \(every check + speed\)) Tj ET
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 532.49 Td ( \(site list\)      \(checks URLs\)     data/alerts.log    \(all sent alerts\)) Tj ET
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 521.29 Td (                                    data/state.json    \(current UP/DOWN status\)) Tj ET
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 510.09 Td (                                    webhook URL        \(Discord / custom\)) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 480.89 Td (-) Tj ET
+BT 64.00 480.89 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (sites.json:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( lists the website to check \(Demo Club Site at http://127.0.0.1:8765/\), how often to check it,) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 467.89 Td (and where to send alerts.) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 452.39 Td (-) Tj ET
+BT 64.00 452.39 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (monitor.py:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( the main Python script that checks websites, tracks failures, saves logs, and sends alerts.) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 436.89 Td (-) Tj ET
+BT 64.00 436.89 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (demo_site.py:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( a sample website you can open in a browser to turn the site OFF \(/down\) and ON \(/up\) during) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 423.89 Td (a live demo.) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 408.39 Td (-) Tj ET
+BT 64.00 408.39 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (trial.py:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( an automatic 8-round test script that checks the bot end-to-end and saves the results.) Tj ET
+BT /F2 10.50 Tf 0.086 0.455 0.722 rg 48.00 387.89 Td (Plan to Run It) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 0.090 0.160 0.290 rg 48.00 358.49 499.28 21.40 re B Q
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 54.00 366.89 Td (Step) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 127.88 379.89 m 127.88 358.49 l S Q
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 133.88 366.89 Td (What to Do) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 437.44 379.89 m 437.44 358.49 l S Q
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 443.44 366.89 Td (Cost / Tool) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 0.972 0.980 0.990 rg 48.00 337.09 499.28 21.40 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 345.49 Td (Setup) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 127.88 358.49 m 127.88 337.09 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 133.88 345.49 Td (Add your website link and webhook URL in sites.json) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 437.44 358.49 m 437.44 337.09 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 443.44 345.49 Td (Free) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 1.000 1.000 1.000 rg 48.00 315.69 499.28 21.40 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 324.09 Td (Test) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 127.88 337.09 m 127.88 315.69 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 133.88 324.09 Td (Run python3 trial.py or try the live demo with demo_site.py + monitor.py) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 437.44 337.09 m 437.44 315.69 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 443.44 324.09 Td (Python 3 only) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 0.972 0.980 0.990 rg 48.00 282.89 499.28 32.80 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 302.69 Td (Run) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 127.88 315.69 m 127.88 282.89 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 133.88 302.69 Td (Leave python3 monitor.py running on a laptop, Raspberry Pi, free cloud) Tj ET
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 133.88 291.29 Td (server, or cron) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 437.44 315.69 m 437.44 282.89 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 443.44 302.69 Td ($0 locally) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 1.000 1.000 1.000 rg 48.00 261.49 499.28 21.40 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 269.89 Td (Review) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 127.88 282.89 m 127.88 261.49 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 133.88 269.89 Td (Open data/history.csv anytime to check uptime and slow load times) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 437.44 282.89 m 437.44 261.49 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 443.44 269.89 Td (Built-in) Tj ET
+BT /F2 10.50 Tf 0.086 0.455 0.722 rg 48.00 238.49 Td (Possible Issues & How We Handle Them) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 220.49 Td (-) Tj ET
+BT 64.00 220.49 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (One random Wi-Fi drop causes a fake alert) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( -> Solved by waiting for 3 failed checks in a row) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 207.49 Td (\(failures_before_alert: 3\).) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 191.99 Td (-) Tj ET
+BT 64.00 191.99 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (Too many messages while a site stays down) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( -> Solved by alerting only when the status changes \(UP -> DOWN) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 178.99 Td (and DOWN -> UP\).) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 163.49 Td (-) Tj ET
+BT 64.00 163.49 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (Webhook fails to send) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( -> The script keeps running and still saves the alert in data/alerts.log.) Tj ET
+q 0.820 0.850 0.900 RG 0.50 w 48.00 36.00 m 547.28 36.00 l S Q
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 493.28 24.00 Td (Page 2 of 3) Tj ET
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 48.00 24.00 Td (Project #30: Uptime Alert Bot  |  Sidhanth Prabhu R (BT2024027)) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 12458 >>
+stream
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 48.00 811.89 Td (Uptime Alert Bot  |  Capstone Report \(#30\)) Tj ET
+q 0.820 0.850 0.900 RG 0.50 w 48.00 805.89 m 547.28 805.89 l S Q
+BT /F2 13.50 Tf 0.043 0.071 0.125 rg 48.00 773.89 Td (Step 5: Small Test / Live Trial Results) Tj ET
+q 0.086 0.455 0.722 RG 1.20 w 48.00 767.89 m 547.28 767.89 l S Q
+BT /F2 10.50 Tf 0.086 0.455 0.722 rg 48.00 744.89 Td (Automatic 8-Round Test \(python3 trial.py\)) Tj ET
+BT /F1 9.50 Tf 0.118 0.161 0.231 rg 48.00 726.89 Td (Using the website from sites.json \(Demo Club Site, http://127.0.0.1:8765/\), trial.py tested normal loading,) Tj ET
+BT /F1 9.50 Tf 0.118 0.161 0.231 rg 48.00 713.69 Td (a quick blip, a real outage \(3 failures in a row\), staying down, and coming back up.) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 0.090 0.160 0.290 rg 48.00 672.69 499.28 32.80 re B Q
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 54.00 692.49 Td (Round) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 92.94 705.49 m 92.94 672.69 l S Q
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 98.94 692.49 Td (What Happened) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 247.71 705.49 m 247.71 672.69 l S Q
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 253.71 692.49 Td (HTTP) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 292.65 705.49 m 292.65 672.69 l S Q
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 298.65 692.49 Td (Status) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 347.57 705.49 m 347.57 672.69 l S Q
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 353.57 692.49 Td (Failed in a) Tj ET
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 353.57 681.09 Td (Row) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 417.47 705.49 m 417.47 672.69 l S Q
+BT /F2 8.40 Tf 1.000 1.000 1.000 rg 423.47 692.49 Td (Alert Sent?) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 0.972 0.980 0.990 rg 48.00 651.29 499.28 21.40 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 659.69 Td (1) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 92.94 672.69 m 92.94 651.29 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 98.94 659.69 Td (Site working normally) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 247.71 672.69 m 247.71 651.29 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 253.71 659.69 Td (200) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 292.65 672.69 m 292.65 651.29 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 298.65 659.69 Td (UP) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 347.57 672.69 m 347.57 651.29 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 353.57 659.69 Td (0/3) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 417.47 672.69 m 417.47 651.29 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 423.47 659.69 Td (No) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 1.000 1.000 1.000 rg 48.00 629.89 499.28 21.40 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 638.29 Td (2) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 92.94 651.29 m 92.94 629.89 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 98.94 638.29 Td (One quick error \(blip\)) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 247.71 651.29 m 247.71 629.89 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 253.71 638.29 Td (500) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 292.65 651.29 m 292.65 629.89 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 298.65 638.29 Td (UP) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 347.57 651.29 m 347.57 629.89 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 353.57 638.29 Td (1/3) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 417.47 651.29 m 417.47 629.89 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 423.47 638.29 Td (No \(ignored\)) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 0.972 0.980 0.990 rg 48.00 608.49 499.28 21.40 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 616.89 Td (3) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 92.94 629.89 m 92.94 608.49 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 98.94 616.89 Td (Working again on its own) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 247.71 629.89 m 247.71 608.49 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 253.71 616.89 Td (200) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 292.65 629.89 m 292.65 608.49 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 298.65 616.89 Td (UP) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 347.57 629.89 m 347.57 608.49 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 353.57 616.89 Td (0/3) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 417.47 629.89 m 417.47 608.49 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 423.47 616.89 Td (No) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 1.000 1.000 1.000 rg 48.00 587.09 499.28 21.40 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 595.49 Td (4) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 92.94 608.49 m 92.94 587.09 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 98.94 595.49 Td (Real outage starts) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 247.71 608.49 m 247.71 587.09 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 253.71 595.49 Td (500) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 292.65 608.49 m 292.65 587.09 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 298.65 595.49 Td (UP) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 347.57 608.49 m 347.57 587.09 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 353.57 595.49 Td (1/3) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 417.47 608.49 m 417.47 587.09 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 423.47 595.49 Td (No \(still checking\)) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 0.972 0.980 0.990 rg 48.00 565.69 499.28 21.40 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 574.09 Td (5) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 92.94 587.09 m 92.94 565.69 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 98.94 574.09 Td (Still failing) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 247.71 587.09 m 247.71 565.69 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 253.71 574.09 Td (500) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 292.65 587.09 m 292.65 565.69 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 298.65 574.09 Td (UP) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 347.57 587.09 m 347.57 565.69 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 353.57 574.09 Td (2/3) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 417.47 587.09 m 417.47 565.69 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 423.47 574.09 Td (No \(still checking\)) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 1.000 1.000 1.000 rg 48.00 544.29 499.28 21.40 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 552.69 Td (6) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 92.94 565.69 m 92.94 544.29 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 98.94 552.69 Td (Outage confirmed) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 247.71 565.69 m 247.71 544.29 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 253.71 552.69 Td (500) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 292.65 565.69 m 292.65 544.29 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 298.65 552.69 Td (DOWN) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 347.57 565.69 m 347.57 544.29 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 353.57 552.69 Td (3/3) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 417.47 565.69 m 417.47 544.29 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 423.47 552.69 Td (Yes: DOWN) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 0.972 0.980 0.990 rg 48.00 522.89 499.28 21.40 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 531.29 Td (7) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 92.94 544.29 m 92.94 522.89 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 98.94 531.29 Td (Still down) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 247.71 544.29 m 247.71 522.89 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 253.71 531.29 Td (500) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 292.65 544.29 m 292.65 522.89 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 298.65 531.29 Td (DOWN) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 347.57 544.29 m 347.57 522.89 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 353.57 531.29 Td (4/3) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 417.47 544.29 m 417.47 522.89 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 423.47 531.29 Td (No \(no repeat spam\)) Tj ET
+q 0.820 0.850 0.900 RG 0.45 w 1.000 1.000 1.000 rg 48.00 501.49 499.28 21.40 re B Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 54.00 509.89 Td (8) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 92.94 522.89 m 92.94 501.49 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 98.94 509.89 Td (Site fixed) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 247.71 522.89 m 247.71 501.49 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 253.71 509.89 Td (200) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 292.65 522.89 m 292.65 501.49 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 298.65 509.89 Td (UP) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 347.57 522.89 m 347.57 501.49 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 353.57 509.89 Td (0/3) Tj ET
+q 0.820 0.850 0.900 RG 0.40 w 417.47 522.89 m 417.47 501.49 l S Q
+BT /F1 8.30 Tf 0.118 0.161 0.231 rg 423.47 509.89 Td (Yes: RECOVERED) Tj ET
+BT /F2 10.00 Tf 0.043 0.071 0.125 rg 48.00 480.49 Td (Test Results \(from data/trial_summary.json\):) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 464.49 Td (-) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 464.49 Td (Total checks run: 8) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 448.99 Td (-) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 448.99 Td (Checks that worked: 3 out of 8 \(37.5%\)) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 433.49 Td (-) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 433.49 Td (Alerts delivered to webhook: 2 \(1 DOWN, 1 RECOVERED\)) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 417.99 Td (-) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 417.99 Td (False alarms on a quick blip: 0) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 402.49 Td (-) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 402.49 Td (Repeat spam alerts while down: 0) Tj ET
+BT /F2 10.50 Tf 0.086 0.455 0.722 rg 48.00 381.99 Td (Live Browser Demo) Tj ET
+q 0.820 0.850 0.900 RG 0.50 w 0.940 0.950 0.965 rg 48.00 257.19 499.28 116.80 re B Q
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 357.99 Td (# Terminal 1: Start the sample website \(open http://127.0.0.1:8765 in a browser\)) Tj ET
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 346.79 Td (python3 demo_site.py) Tj ET
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 335.59 Td () Tj ET
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 324.39 Td (# Terminal 2: Start the monitor) Tj ET
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 313.19 Td (python3 monitor.py) Tj ET
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 301.99 Td () Tj ET
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 290.79 Td (# Terminal 3: Turn the site off and back on \(or click the button in the browser\)) Tj ET
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 279.59 Td (curl http://127.0.0.1:8765/down) Tj ET
+BT /F3 8.20 Tf 0.043 0.071 0.125 rg 58.00 268.39 Td (curl http://127.0.0.1:8765/up) Tj ET
+BT /F2 13.50 Tf 0.043 0.071 0.125 rg 48.00 231.19 Td (Step 6: Bonus / Achievements & Future Ideas) Tj ET
+q 0.086 0.455 0.722 RG 1.20 w 48.00 225.19 m 547.28 225.19 l S Q
+BT /F2 10.00 Tf 0.043 0.071 0.125 rg 48.00 204.19 Td (What We Built & Tested) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 188.19 Td (-) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 188.19 Td (Works with only built-in Python 3 tools, with nothing extra to install.) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 172.69 Td (-) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 172.69 Td (Caught the real outage in testing with 0 false alarms and 0 repeat spam.) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 157.19 Td (-) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 157.19 Td (Sends real webhook alerts and saves complete logs \(data/history.csv and data/alerts.log\).) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 141.69 Td (-) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 141.69 Td (Comes with both a fast automatic test \(trial.py\) and a live browser demo \(demo_site.py\).) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 126.19 Td (-) Tj ET
+BT /F1 9.40 Tf 0.118 0.161 0.231 rg 64.00 126.19 Td (Includes an 8-slide PowerPoint deck \(PRESENTATION.pptx\).) Tj ET
+BT /F2 10.00 Tf 0.043 0.071 0.125 rg 48.00 107.69 Td (Future Ideas) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 91.69 Td (1.) Tj ET
+BT 64.00 91.69 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (HTTPS expiry warning:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( warn owners 14 days before a site's security certificate expires.) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 76.19 Td (2.) Tj ET
+BT 64.00 76.19 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (Slow-site warning:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( send a heads-up if a website starts loading very slowly before it crashes.) Tj ET
+BT /F2 9.40 Tf 0.086 0.455 0.722 rg 51.00 60.69 Td (3.) Tj ET
+BT 64.00 60.69 Td /F2 9.40 Tf 0.043 0.071 0.125 rg (Live status page:) Tj /F1 9.40 Tf 0.118 0.161 0.231 rg ( turn data/state.json into a simple web page anyone can check.) Tj ET
+q 0.820 0.850 0.900 RG 0.50 w 48.00 36.00 m 547.28 36.00 l S Q
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 493.28 24.00 Td (Page 3 of 3) Tj ET
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 48.00 24.00 Td (Project #30: Uptime Alert Bot  |  Sidhanth Prabhu R (BT2024027)) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 11 0 R >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000137 00000 n 
+0000000207 00000 n 
+0000000282 00000 n 
+0000000350 00000 n 
+0000000428 00000 n 
+0000008530 00000 n 
+0000008692 00000 n 
+0000016761 00000 n 
+0000016924 00000 n 
+0000029436 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+29600
+%%EOF
