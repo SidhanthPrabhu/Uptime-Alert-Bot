@@ -1,0 +1,9 @@
+timestamp,name,url,ok,status,latency_ms,error
+2026-12-13T09:24:54Z,Demo Club Site,http://127.0.0.1:8765/,True,200,7,
+2026-12-13T09:24:54Z,Demo Club Site,http://127.0.0.1:8765/,False,500,1,HTTP 500
+2026-12-13T09:24:54Z,Demo Club Site,http://127.0.0.1:8765/,True,200,1,
+2026-12-13T09:24:54Z,Demo Club Site,http://127.0.0.1:8765/,False,500,1,HTTP 500
+2026-12-13T09:24:54Z,Demo Club Site,http://127.0.0.1:8765/,False,500,1,HTTP 500
+2026-12-13T09:24:54Z,Demo Club Site,http://127.0.0.1:8765/,False,500,1,HTTP 500
+2026-12-13T09:24:54Z,Demo Club Site,http://127.0.0.1:8765/,False,500,1,HTTP 500
+2026-12-13T09:24:54Z,Demo Club Site,http://127.0.0.1:8765/,True,200,1,

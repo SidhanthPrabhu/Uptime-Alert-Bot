@@ -1,0 +1,13 @@
+{
+  "check_interval_seconds": 1,
+  "timeout_seconds": 2,
+  "failures_before_alert": 3,
+  "webhook_url": "http://127.0.0.1:36825/alert",
+  "sites": [
+    {
+      "name": "Demo Club Site",
+      "url": "http://127.0.0.1:8765/",
+      "owner": "Tech Club Lead"
+    }
+  ]
+}

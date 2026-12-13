@@ -12,15 +12,10 @@ env/
 .env
 .env.*
 
-# Runtime logs generated locally by monitor.py and trial.py
-data/state.json
-data/history.csv
-data/alerts.log
-data/trial_sites.json
-
 # Reference brief & Office lock files
 capstone-projects-ideas.pdf
 ~$*
+*:Zone.Identifier
 
 # OS / Editor
 .DS_Store

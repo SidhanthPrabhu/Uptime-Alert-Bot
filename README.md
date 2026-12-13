@@ -130,10 +130,13 @@ python3 monitor.py          # continuous loop
 ├── REPORT.pdf                  # Printable capstone report (PDF)
 ├── PRESENTATION.pptx           # 8-slide impact presentation (PowerPoint)
 └── data/
-    └── trial_summary.json      # Saved output from the latest trial run
+    ├── trial_summary.json      # Saved output from the latest trial run
+    ├── history.csv             # Check history and response times
+    ├── alerts.log              # Sent alert history
+    └── state.json              # Latest UP/DOWN status
 ```
 
-*(Runtime logs `data/state.json`, `data/history.csv`, `data/alerts.log`, `data/trial_sites.json`, and `capstone-projects-ideas.pdf` are listed in `.gitignore`.)*
+*(The reference brief `capstone-projects-ideas.pdf` is listed in `.gitignore`.)*
 
 ---
 

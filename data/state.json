@@ -1,0 +1,10 @@
+{
+  "http://127.0.0.1:8765/": {
+    "name": "Demo Club Site",
+    "status": "UP",
+    "consecutive_failures": 0,
+    "last_checked": "2026-12-13T09:24:54Z",
+    "last_latency_ms": 1,
+    "last_http_status": "200"
+  }
+}
