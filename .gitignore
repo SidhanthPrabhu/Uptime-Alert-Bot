@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+
+# Runtime logs generated locally by monitor.py and trial.py
+data/state.json
+data/history.csv
+data/alerts.log
+data/trial_sites.json
+
+# Reference brief & Office lock files
+capstone-projects-ideas.pdf
+~$*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

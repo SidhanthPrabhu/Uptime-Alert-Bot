@@ -1,0 +1,100 @@
+{
+  "total_checks": 8,
+  "up_checks": 3,
+  "uptime_pct": 37.5,
+  "webhooks_received": 2,
+  "alerts": [
+    "[2026-12-13T09:24:54Z] DOWN: Demo Club Site (http://127.0.0.1:8765/) failed 3 checks in a row (HTTP 500) [owner: Tech Club Lead]",
+    "[2026-12-13T09:24:54Z] RECOVERED: Demo Club Site (http://127.0.0.1:8765/) is back UP (HTTP 200 in 1ms) [owner: Tech Club Lead]"
+  ],
+  "rounds": [
+    {
+      "round": "Round 1: Normal traffic (UP)",
+      "name": "Demo Club Site",
+      "url": "http://127.0.0.1:8765/",
+      "ok": true,
+      "http_status": "200",
+      "latency_ms": 7,
+      "state": "UP",
+      "consecutive_failures": 0,
+      "alert_sent": null
+    },
+    {
+      "round": "Round 2: Single brief blip (1/3, ignored)",
+      "name": "Demo Club Site",
+      "url": "http://127.0.0.1:8765/",
+      "ok": false,
+      "http_status": "500",
+      "latency_ms": 1,
+      "state": "UP",
+      "consecutive_failures": 1,
+      "alert_sent": null
+    },
+    {
+      "round": "Round 3: Site recovers on its own (no false alarm)",
+      "name": "Demo Club Site",
+      "url": "http://127.0.0.1:8765/",
+      "ok": true,
+      "http_status": "200",
+      "latency_ms": 1,
+      "state": "UP",
+      "consecutive_failures": 0,
+      "alert_sent": null
+    },
+    {
+      "round": "Round 4: Real outage begins (failure 1/3, confirming)",
+      "name": "Demo Club Site",
+      "url": "http://127.0.0.1:8765/",
+      "ok": false,
+      "http_status": "500",
+      "latency_ms": 1,
+      "state": "UP",
+      "consecutive_failures": 1,
+      "alert_sent": null
+    },
+    {
+      "round": "Round 5: Still failing (failure 2/3, confirming)",
+      "name": "Demo Club Site",
+      "url": "http://127.0.0.1:8765/",
+      "ok": false,
+      "http_status": "500",
+      "latency_ms": 1,
+      "state": "UP",
+      "consecutive_failures": 2,
+      "alert_sent": null
+    },
+    {
+      "round": "Round 6: Outage confirmed (failure 3/3 -> DOWN alert!)",
+      "name": "Demo Club Site",
+      "url": "http://127.0.0.1:8765/",
+      "ok": false,
+      "http_status": "500",
+      "latency_ms": 1,
+      "state": "DOWN",
+      "consecutive_failures": 3,
+      "alert_sent": "DOWN: Demo Club Site (http://127.0.0.1:8765/) failed 3 checks in a row (HTTP 500) [owner: Tech Club Lead]"
+    },
+    {
+      "round": "Round 7: Still down (4/3, should NOT spam repeat alert)",
+      "name": "Demo Club Site",
+      "url": "http://127.0.0.1:8765/",
+      "ok": false,
+      "http_status": "500",
+      "latency_ms": 1,
+      "state": "DOWN",
+      "consecutive_failures": 4,
+      "alert_sent": null
+    },
+    {
+      "round": "Round 8: Fixed! (back UP -> RECOVERED alert!)",
+      "name": "Demo Club Site",
+      "url": "http://127.0.0.1:8765/",
+      "ok": true,
+      "http_status": "200",
+      "latency_ms": 1,
+      "state": "UP",
+      "consecutive_failures": 0,
+      "alert_sent": "RECOVERED: Demo Club Site (http://127.0.0.1:8765/) is back UP (HTTP 200 in 1ms) [owner: Tech Club Lead]"
+    }
+  ]
+}
